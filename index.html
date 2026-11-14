@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c2853">
+<title>PropSathi | Aapka Property Saathi</title><meta name="description" content="Find properties to buy, rent or sell and explore popular projects with PropSathi.">
+<style>
+:root{--navy:#0c2853;--blue:#174ba1;--orange:#f97316;--green:#0a9964;--muted:#637a9a;--border:#dce6f3;--paper:#f6f8fc;--shadow:0 8px 28px rgba(15,40,81,.09)}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--navy);background:#fff}button,input,textarea,select{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{cursor:pointer} .wrap{width:min(1140px,calc(100% - 36px));margin:auto}.topbar{position:sticky;top:0;z-index:100;background:#fff;box-shadow:0 2px 9px #112b4a12}.nav{min-height:70px;display:flex;align-items:center;gap:24px}.brand{font-size:27px;font-weight:850;letter-spacing:-1.2px;white-space:nowrap}.brand .mark{font-size:31px;vertical-align:-2px}.brand span:last-child{color:#254e88}.menu{display:flex;align-items:center;gap:20px;margin-left:auto}.menu>a{font-size:13px;font-weight:750;white-space:nowrap}.menu>a:hover,.menu>a.active{color:#f97316}.nav-actions{display:flex;gap:8px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:0;border-radius:9px;padding:13px 20px;font-size:13px;font-weight:800;text-align:center;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.btn.orange{background:var(--orange);color:#fff}.btn.green{background:#11884b;color:white}.btn.blue{background:var(--navy);color:white}.btn.outline{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}.btn.white{background:#fff;color:var(--orange)}.btn.small{padding:10px 13px}.mobile-menu{display:none;background:white;border:1px solid var(--border);border-radius:8px;padding:9px 13px;font-size:21px}.hero{background:linear-gradient(113deg,#0b203e 0%,#112f62 53%,#1b58ba 100%);color:white;padding:48px 0 30px}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}.eyebrow{display:inline-block;color:#fff;background:#f97316;font-size:11px;font-weight:850;text-transform:uppercase;letter-spacing:.8px;padding:7px 13px;border-radius:25px}.hero h1{font-size:clamp(35px,4.3vw,57px);letter-spacing:-1.7px;line-height:1.04;margin:18px 0 12px}.hero h1 strong{color:#ff7622}.hero-note{border:1px solid #ffffff35;border-radius:13px;padding:16px;background:#ffffff12;margin:12px 0 15px}.hero-note b{font-size:16px}.hero-note p{margin:6px 0 0;color:#d7e5fb;font-size:13px;line-height:1.6}.action-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:15px}.action-tiles a{color:white;text-align:center;padding:12px 5px;border-radius:9px;background:#183c78;font-size:13px;font-weight:850}.action-tiles a:nth-child(2){background:#0db28b}.action-tiles a:nth-child(3){background:#e07822}.action-tiles a:nth-child(4){background:#2066c9}.action-tiles a:nth-child(5){background:#ba580a}.action-tiles a:nth-child(6){background:#118650}.hero-photo{width:100%;height:290px;object-fit:cover;border-radius:14px;background:#26456b}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:12px}.stat{background:#ffffff13;border:1px solid #ffffff25;border-radius:9px;text-align:center;padding:12px 4px}.stat strong{display:block;color:#ff771c;font-size:22px}.stat small{color:#dce9fb;font-size:11px}.lead-box{background:linear-gradient(135deg,#c9dcf6,#dbe6f7);color:#07346f;padding:28px;border-radius:20px;box-shadow:var(--shadow)}.lead-box h2{font-size:23px;margin:0 0 5px}.lead-box .intro{font-size:13px;color:#5273a0;margin:0 0 19px}.switches{display:flex;background:#c1d3f0;border-radius:10px;padding:4px;gap:4px;margin-bottom:15px}.switches button{flex:1;padding:11px 4px;border:0;border-radius:8px;background:transparent;color:#22497d;font-weight:750;font-size:12px}.switches button.selected{background:#123b7a;color:white;box-shadow:0 3px 8px #45669b44}.form-stack{display:grid;gap:10px}.field{width:100%;border:1px solid #bbcee9;background:transparent;border-radius:9px;padding:13px;color:#113e79;outline:0}.field::placeholder{color:#7593bb}.field:focus{border-color:#2c75ce;background:#ffffff70}.lead-box textarea.field{min-height:88px;resize:vertical}.form-status{min-height:16px;font-size:12px;margin:8px 0 0;color:#0a6650}.tiny{text-align:center;font-size:11px;color:#5178a3;margin-top:10px}.tiny a{font-weight:850;color:#0a3674}.section{padding:64px 0}.section.soft{background:var(--paper)}.center{text-align:center}.kicker{font-size:11px;font-weight:900;letter-spacing:1.5px;color:#f46a09;text-transform:uppercase}.section h2{font-size:clamp(25px,3vw,35px);margin:8px 0 9px;letter-spacing:-.5px}.sub{font-size:14px;color:var(--muted);margin:0 0 35px}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service-card{padding:24px;border:1px solid var(--border);border-radius:15px;background:#fff;box-shadow:0 2px 0 #122e5a08}.service-icon{font-size:32px}.service-card h3{font-size:18px;margin:16px 0 10px}.service-card p{font-size:13px;color:var(--muted);line-height:1.6;min-height:44px}.text-link{color:#ed6d13;font-size:13px;font-weight:800}.head-row{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:25px}.head-row h2{margin-bottom:0}.head-row .sub{margin:5px 0 0}.link-actions{display:flex;gap:14px;font-size:13px;font-weight:800}.listing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.property-card{border:1px solid var(--border);border-radius:16px;overflow:hidden;background:white;box-shadow:0 3px 8px #0b2c5510}.property-image{height:200px;position:relative;overflow:hidden;background:linear-gradient(135deg,#647da1,#b5b8bf)}.property-image img{width:100%;height:100%;object-fit:cover;transition:transform .3s}.property-card:hover img{transform:scale(1.04)}.pills{position:absolute;top:12px;left:12px;display:flex;gap:5px}.pill{background:#fff;color:#0f2b53;border-radius:5px;font-size:10px;font-weight:900;padding:7px 9px}.pill.for-sale{background:#0d3062;color:#fff}.pill.for-rent{background:#04a472;color:#fff}.price{position:absolute;bottom:11px;left:13px;color:white;font-size:22px;font-weight:900;text-shadow:0 2px 9px #000b}.property-body{padding:17px}.property-body h3{font-size:16px;line-height:1.3;margin:0 0 8px}.location{font-size:12px;color:var(--muted);margin-bottom:11px}.details{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.details span{font-size:11px;font-weight:750;background:#edf3fa;padding:6px 8px;border-radius:7px}.tags{display:flex;gap:6px;flex-wrap:wrap;min-height:29px;margin:13px 0}.tags span{color:#6480a3;border:1px solid #d8e6f6;border-radius:22px;font-size:10px;padding:5px 8px}.card-actions{display:grid;grid-template-columns:1fr 1fr 34px;gap:7px;padding-top:12px;border-top:1px solid #e8eef7}.card-actions .btn{padding:10px 4px;font-size:11px}.wa-mini{display:grid;place-items:center;background:#118647;color:white;border-radius:8px;font-weight:850}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:none}.step{border:1px solid var(--border);border-top:3px solid #123c7c;border-radius:11px;padding:24px;background:#fff}.step:nth-child(2){border-top-color:var(--orange)}.step:nth-child(3){border-top-color:#0da879}.step-number{font-size:43px;font-weight:900;color:#d7e0ec}.step:nth-child(2) .step-number{color:#fce1d2}.step:nth-child(3) .step-number{color:#d3f0e4}.step h3{font-size:15px}.step p{font-size:13px;line-height:1.65;color:var(--muted)}.sell{background:linear-gradient(108deg,#123366,#1855ae);color:#fff}.sell-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:42px}.sell h2{font-size:34px;margin:12px 0}.sell p{color:#e3eaf6;font-size:14px;line-height:1.7}.checks{padding:0;list-style:none;font-size:13px;line-height:2.3}.checks li:before{content:'✓';margin-right:10px;color:#ff791c;font-weight:900}.sell img{width:100%;height:300px;object-fit:cover;border-radius:16px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:960px;margin:auto}.contact-cards{display:grid;gap:12px;align-content:start}.contact-card{padding:19px;border:1px solid var(--border);border-radius:12px;background:white;display:flex;gap:14px;align-items:center}.contact-card b{display:block;font-size:14px}.contact-card small{color:var(--muted)}.query-form{background:white;border:1px solid var(--border);border-top:3px solid #0bab73;padding:24px;border-radius:15px;box-shadow:var(--shadow)}.query-form h3{margin:0 0 8px}.query-form .field{background:#fff;border-color:#dbe5f2}.query-form .switches{background:#f2f5fa}.query-form .switches button.selected{background:#0b2b5c}.faq{max-width:850px;margin:30px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.faq details{border:1px solid var(--border);border-radius:10px;background:#fff;padding:15px}.faq summary{font-size:13px;font-weight:800;cursor:pointer}.faq p{font-size:12px;line-height:1.6;color:var(--muted)}.cta{text-align:center;padding:42px 15px;background:linear-gradient(95deg,#ff7411,#df5700);color:white}.cta h2{font-size:29px;margin:0 0 8px}.cta p{font-size:13px;max-width:430px;margin:0 auto 20px}.footer{background:#091f3d;color:#d5e1f2;padding:42px 0 24px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:50px}.footer h4{font-size:11px;letter-spacing:1.3px;color:var(--orange);text-transform:uppercase}.footer p,.footer a{font-size:12px;line-height:1.9}.footer a{display:block}.footer a:hover{color:#ff9a54}.footer-bottom{border-top:1px solid #ffffff24;margin-top:30px;padding-top:17px;display:flex;justify-content:space-between;font-size:11px;color:#9db0ce}.modal{position:fixed;inset:0;background:#061a37ad;display:none;align-items:center;justify-content:center;padding:20px;z-index:200}.modal.show{display:flex}.modal-card{background:white;border-radius:16px;padding:26px;width:min(490px,100%);max-height:85vh;overflow:auto;position:relative}.close{position:absolute;right:14px;top:13px;border:0;background:#f0f4fa;border-radius:50%;width:33px;height:33px;font-size:22px}.notice{font-size:12px;line-height:1.6;color:#637d9f;margin-top:16px}.empty{text-align:center;padding:35px;color:var(--muted)}.filter-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.filter-row button{border:1px solid var(--border);background:#fff;color:var(--navy);border-radius:20px;padding:8px 15px;font-weight:750}.filter-row button.active{background:var(--navy);color:white}.hidden{display:none!important}@media(max-width:1000px){.nav{gap:10px}.menu{gap:11px}.nav-actions .btn{padding:10px}.hero-grid{gap:25px}}@media(max-width:800px){.mobile-menu{display:block;margin-left:auto}.nav-actions{display:none}.menu{display:none;position:absolute;top:69px;left:0;right:0;background:#fff;box-shadow:0 9px 18px #0002;padding:20px;flex-direction:column;align-items:stretch}.menu.show{display:flex}.hero-grid,.sell-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:32px 0}.lead-box{max-width:580px;width:100%;margin:auto}.service-grid,.listing-grid,.project-grid,.steps{grid-template-columns:repeat(2,1fr)}.faq{grid-template-columns:1fr}}@media(max-width:560px){.wrap{width:min(100% - 28px,1140px)}.hero h1{font-size:38px}.hero-photo{height:220px}.lead-box{padding:20px}.stats{grid-template-columns:repeat(2,1fr)}.service-grid,.listing-grid,.project-grid,.steps,.footer-grid{grid-template-columns:1fr}.section{padding:42px 0}.head-row{display:block}.link-actions{margin-top:13px}.footer-bottom{flex-direction:column;gap:10px}.brand{font-size:23px}.hero-grid{gap:27px}}
+
+
+/* === Utility tools: Callback / WhatsApp / Assistant === */
+.ask-assistant{position:fixed;right:24px;bottom:24px;z-index:121;background:#1658bc;color:#fff;border-radius:999px;box-shadow:0 14px 34px rgba(14,56,124,.28);display:flex;align-items:center;gap:10px;padding:14px 18px;font-size:15px;font-weight:900}
+.ask-assistant .chatdot{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#0e3f90;font-size:18px}
+.modal-panel{position:fixed;inset:0;background:rgba(18,34,59,.48);display:none;align-items:center;justify-content:center;padding:22px;z-index:200}
+.modal-panel.show{display:flex}
+.popup{width:min(100%,860px);background:#fff;border-radius:24px;box-shadow:0 24px 60px rgba(13,34,74,.28);overflow:hidden;position:relative}
+.popup.small{width:min(100%,460px)}
+.popup-head{padding:20px 22px;color:#fff;display:flex;align-items:flex-start;gap:14px}
+.popup-head .hdicon{width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-size:25px;flex:0 0 auto}
+.popup-head h3{margin:0;font-size:19px;line-height:1.1}
+.popup-head p{margin:4px 0 0;font-size:12px;color:rgba(255,255,255,.88)}
+.popup-head.callback{background:linear-gradient(135deg,#1f74ea,#2364cc)}
+.popup-head.whats{background:linear-gradient(135deg,#18a85e,#159a64)}
+.popup-head.assistant{background:linear-gradient(135deg,#1948a4,#0c2f6b)}
+.popup-close{position:absolute;top:18px;right:18px;border:0;background:transparent;color:#fff;font-size:34px;line-height:1;cursor:pointer}
+.popup-body{padding:18px 18px 20px}
+.popup-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.popup-label{display:block;margin:0 0 6px;font-size:14px;font-weight:800;color:#3b4c67}
+.popup-field,.popup-select,.popup-textarea{width:100%;border:1.5px solid #cfdcf0;border-radius:14px;padding:14px 14px;background:#fff;color:#173968;outline:none}
+.popup-field:focus,.popup-select:focus,.popup-textarea:focus{border-color:#2d74d7;box-shadow:0 0 0 3px rgba(45,116,215,.10)}
+.popup-textarea{min-height:88px;resize:vertical}
+.segmented{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.segmented button,.assistant-grid button{border:1px solid #cfe0d4;background:#f4faf6;color:#144f3a;border-radius:12px;padding:14px 8px;font-size:13px;font-weight:900}
+.segmented button.active{border-color:#15a05c;background:#eaf8ef;box-shadow:0 0 0 1px #15a05c inset}
+.preview-box{border:1px solid #d8e8dc;background:#f5fbf7;border-radius:14px;padding:14px 14px 12px;margin-top:12px;color:#39556b}
+.preview-box .cap{font-size:12px;font-weight:900;color:#168c57;text-transform:uppercase;margin-bottom:8px}
+.popup-submit{width:100%;margin-top:12px;border:0;border-radius:14px;padding:16px 18px;font-size:17px;font-weight:900;color:#fff;background:#276ed8}
+.popup-submit.green{background:#1ba760}
+.popup-note{text-align:center;color:#71839d;font-size:11px;line-height:1.35;margin-top:10px}
+.assistant-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.assistant-grid button{background:#f7f9fd;border-color:#dbe5f3;color:#183968}
+.assistant-chatbox{border:1px solid #dce7f5;border-radius:16px;background:#f8fbff;padding:14px;margin-top:14px;min-height:180px}
+.assistant-msg{margin:0 0 12px;font-size:14px;line-height:1.55;color:#45617f}
+.assistant-input-row{display:flex;gap:8px;margin-top:14px}
+.assistant-input-row input{flex:1;border:1.5px solid #cfdbed;border-radius:12px;padding:12px 14px}
+.assistant-send{border:0;background:#1658bc;color:#fff;border-radius:12px;padding:12px 16px;font-weight:800}
+@media (max-width:900px){.ask-assistant{right:16px;bottom:18px}.segmented{grid-template-columns:repeat(2,1fr)}.popup-grid-2,.assistant-grid{grid-template-columns:1fr}}
+@media (max-width:700px){.popup{border-radius:18px}.popup-head{padding:16px 16px 18px}.popup-body{padding:15px}.popup-grid-2{grid-template-columns:1fr}.popup-submit{font-size:15px;padding:14px}.ask-assistant{padding:12px 15px;font-size:14px}.ask-assistant .chatdot{width:34px;height:34px}}
+
+
+/* PropSathi app-style UX v2 */
+:root{--navy:#102e59;--orange:#f36c22;--paper:#f7f9fd;--shadow:0 12px 40px rgba(15,45,91,.09)}
+body{background:#fff;letter-spacing:.005em} .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.topbar{box-shadow:0 1px 12px #18396514}.nav{min-height:68px}.brand{font-size:25px}.menu{gap:16px}.menu>a:not(.btn){font-size:13px;font-weight:700}.menu .btn{border-radius:10px;white-space:nowrap}
+.hero{padding:52px 0 45px;background:linear-gradient(118deg,#0d2346 0%,#174b98 100%)}.hero-grid{gap:44px;align-items:center}.hero h1{font-size:clamp(37px,4.1vw,58px);line-height:1.08;letter-spacing:-1.5px;margin:14px 0}.hero-slogan{font-size:15px;color:#dce9ff;line-height:1.7;max-width:470px;margin:16px 0 22px}
+.quick-find{display:flex;align-items:center;gap:10px;background:white;border-radius:13px;padding:7px 7px 7px 16px;box-shadow:0 10px 25px #071a3938;max-width:550px;color:#577699}.quick-find>span{font-size:28px}.quick-find input{font-size:14px;min-width:0;flex:1;border:0;outline:none;color:#143769;padding:10px 0;background:transparent}.quick-find button{border:0;background:#f36c22;color:white;border-radius:9px;padding:13px 18px;font-size:13px;font-weight:800}
+.action-tiles{margin-top:18px;margin-bottom:20px;grid-template-columns:repeat(3,1fr)}.action-tiles a{background:#ffffff1b!important;border:1px solid #ffffff38;padding:13px 8px;font-size:13px}.action-tiles a:hover{background:#ffffff32!important}.hero-photo{height:226px;object-fit:cover;border-radius:16px}
+.lead-box{padding:28px;background:#fff;box-shadow:0 18px 52px #071a392b;color:#17345d}.lead-box h2{font-size:24px}.lead-box .intro{color:#617695}.lead-box .switches{background:#f2f5fb}.lead-box .switches button{color:#344a66}.lead-box .switches button.selected{background:#123c7a;color:#fff}.lead-box .field{border-color:#d8e1ee;background:#f9fbfe;color:#17345d}.lead-box .field::placeholder{color:#8293ab}.lead-box .field:focus{background:white}.lead-box .tiny{color:#697f9d}
+.section{padding:52px 0}.section h2{font-size:clamp(25px,2.6vw,32px)}.service-grid{grid-template-columns:repeat(3,1fr);gap:14px}.service-card{padding:21px;border-radius:15px;transition:box-shadow .2s,transform .2s}.service-card:hover,.property-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #0d316018}.service-icon{font-size:26px}.service-card h3{margin:10px 0 6px}.service-card p{margin:7px 0 12px}.property-image{height:185px}.property-body{padding:15px}.property-card{transition:transform .2s,box-shadow .2s}.filter-row button{cursor:pointer}.filter-row button.active{background:#123c7a}
+.ask-assistant{padding:12px 14px;box-shadow:0 9px 28px #081d4350}.ask-assistant .chatdot{width:30px;height:30px}
+.mobile-bottom-nav{display:none}.section.soft{background:#f8fafe}.faq details{padding:15px 17px}.footer{padding-bottom:34px}
+@media(max-width:1020px){.nav{gap:8px}.menu{gap:9px}.menu>a:not(.btn){font-size:12px}.menu .btn{padding:9px 10px;font-size:11px}.brand{font-size:21px}}
+@media(max-width:800px){.menu{gap:0;align-items:stretch}.menu a,.menu button{padding:13px!important;text-align:left;justify-content:flex-start}.hero{padding:32px 0 40px}.hero-grid{gap:30px}.hero-photo{height:185px}.service-grid{grid-template-columns:repeat(2,1fr)}.mobile-bottom-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;bottom:0;left:0;right:0;z-index:125;background:#fff;border-top:1px solid #dde7f4;box-shadow:0 -5px 23px #061b3920;padding:7px 4px calc(7px + env(safe-area-inset-bottom))}.mobile-bottom-nav a,.mobile-bottom-nav button{color:#546984;background:transparent;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-weight:800;padding:6px 0}.mobile-bottom-nav span{font-size:20px}.mobile-bottom-nav .selected{color:#1154af}.ask-assistant{bottom:79px;right:14px;z-index:124}.ask-assistant span:last-child{display:none}.ask-assistant .chatdot{width:34px;height:34px}.footer{padding-bottom:102px} }
+@media(max-width:560px){.hero h1{font-size:35px}.hero-photo{height:170px}.quick-find button{padding:12px 11px}.action-tiles{gap:6px}.action-tiles a{font-size:11px;padding:12px 2px}.section{padding:38px 0}.service-grid{grid-template-columns:repeat(2,1fr);gap:10px}.service-card{padding:14px}.service-card h3{font-size:14px}.service-card p{font-size:11px;min-height:68px}.service-icon{font-size:24px}.service-card .text-link{font-size:11px}.lead-box{padding:22px}.listing-grid,.project-grid{grid-template-columns:1fr}}
+
+
+.admin-nav-link{font-size:12px;opacity:.8}.admin-nav-link:hover{opacity:1}
+
+.integrated-panel{padding:55px 0;background:#f6f8fc;scroll-margin-top:75px}
+.integrated-panel:nth-of-type(even){background:#fff}
+.integrated-panel h2{font-size:clamp(25px,3vw,34px);margin:8px 0 16px}
+.int-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.int-card{background:#fff;border:1px solid #dce6f3;border-radius:16px;padding:25px;box-shadow:0 5px 20px #0c285309}
+.int-field{display:block;margin-top:14px;font-size:13px;font-weight:750}
+.int-field input{width:100%;margin-top:6px;border:1px solid #cbd9eb;border-radius:9px;padding:12px}
+.int-stat{display:flex;justify-content:space-between;gap:14px;margin:14px 0}
+.int-value{font-size:34px;font-weight:900;color:#1856b3}
+.int-table-wrap{overflow:auto}.int-table{border-collapse:collapse;width:100%;min-width:630px;font-size:12px}
+.int-table th,.int-table td{padding:10px;border-bottom:1px solid #e1e9f4;text-align:left}
+.int-disclaimer{font-size:12px;line-height:1.6;color:#526a86}
+.int-btn{border:0;border-radius:9px;background:#1454ae;color:#fff;padding:13px 17px;font-weight:800;cursor:pointer}
+@media(max-width:750px){.int-grid{grid-template-columns:1fr}.int-card{padding:18px}}
+/* Compact NEWS broadcast strip inspired by the supplied screenshot */
+.public-broadcast{display:block;background:#f0f4fc;color:#3c4b63;border:1px solid #dfe6f3;border-left:4px solid #198743;border-radius:10px;margin:6px auto 9px;width:min(1180px,calc(100% - 24px));padding:0;min-height:43px;box-shadow:0 3px 12px #1c3b6210}
+.public-broadcast[hidden]{display:none!important}
+.public-broadcast.offer{border-left-color:#ed821c;background:#fff8eb}
+.public-broadcast.alert{border-left-color:#dc3651;background:#fff2f4}
+.public-broadcast .bcast-row{display:flex;align-items:center;gap:14px;min-height:41px;padding:7px 12px}
+.bcast-tag{flex:none;background:#15144e;color:white;font-size:10px;font-weight:900;padding:6px 11px;border-radius:999px;letter-spacing:.2px}
+.public-broadcast.offer .bcast-tag{background:#b5520f}.public-broadcast.alert .bcast-tag{background:#ae2247}
+.bcast-content{min-width:0;flex:1;display:flex;gap:9px;align-items:center;justify-content:center;font-size:12px;line-height:1.5;color:#46536e}
+.bcast-content strong{color:#253755;font-weight:750}
+.bcast-message{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.bcast-actions{display:flex;align-items:center;gap:9px;flex:none}
+.bcast-actions a{color:#174a93;font-weight:800;text-decoration:underline;font-size:11px;white-space:nowrap}
+.bcast-actions a[hidden]{display:none}
+.bcast-actions button{background:transparent;color:#72809a;border:0;border-radius:6px;padding:3px 5px;font-size:18px;line-height:1}
+.bcast-actions button:hover{background:#dce6f5}
+@media(max-width:680px){.public-broadcast .bcast-row{gap:8px;padding:7px 9px}.bcast-content{font-size:11px;justify-content:flex-start}.bcast-content strong{display:none}.bcast-actions a{font-size:10px}.bcast-tag{font-size:9px;padding:5px 8px}}
+
+/* PREMIUM PUBLIC LANDING • visual clarity upgrade */
+:root{--navy:#0c2750;--orange:#fa7122;--paper:#f5f8fd;--border:#e0e9f6;--shadow:0 14px 40px rgba(14,42,80,.1)}
+body{background:#fff;color:#102c54;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1220px,calc(100% - 48px))}
+.topbar{box-shadow:0 5px 22px rgba(8,36,77,.08);border-bottom:1px solid #e8eef8}
+.nav{min-height:78px;gap:16px}.brand{font-size:29px}.menu{gap:17px}.menu>a{font-size:13px}
+.hero{background:radial-gradient(ellipse at 92% 15%,rgba(58,116,227,.42),transparent 42%),linear-gradient(115deg,#091d3d 0%,#102e63 50%,#194f9c 100%);padding:64px 0 70px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;width:400px;height:400px;border:1px solid #ffffff10;border-radius:50%;left:-190px;bottom:-250px;pointer-events:none}
+.hero-grid{gap:66px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(43px,4.5vw,68px);line-height:1.07;letter-spacing:-1.9px;max-width:640px;margin:18px 0 16px}
+.hero h1 strong{color:#ff852e}.hero-slogan{font-size:17px!important;line-height:1.75!important;color:#e0eaff!important;max-width:570px}
+.eyebrow{background:rgba(255,126,36,.2);border:1px solid rgba(255,150,63,.45);color:#ffcc9f;padding:9px 16px;letter-spacing:.7px}
+.quick-find{max-width:590px;margin-top:24px;padding:7px 7px 7px 19px;border-radius:15px;border:2px solid #ffffff4f;box-shadow:0 18px 42px #05163170}
+.quick-find button{border-radius:10px;background:#ff741e;padding:15px 25px;font-size:14px}
+.action-tiles{margin-top:18px;gap:11px}.action-tiles a{border-radius:12px!important;padding:15px 10px!important;transition:background .2s,transform .2s}.action-tiles a:hover{transform:translateY(-2px)}
+.hero-photo{height:235px;border:1px solid #ffffff25;box-shadow:0 17px 40px #03153058}
+.lead-box{border-radius:24px;padding:34px;background:#fff;box-shadow:0 24px 65px rgba(1,16,42,.4);border:1px solid rgba(255,255,255,.68)}
+.lead-box h2{font-size:28px;letter-spacing:-.7px}.lead-box .intro{font-size:14px;line-height:1.6;margin-bottom:19px}
+.lead-box .field{min-height:51px;border:1.4px solid #d7e3f3;background:#f7faff;border-radius:12px;font-size:14px}
+.lead-box textarea.field{min-height:94px}
+.lead-box .btn.orange{min-height:52px;font-size:14px;border-radius:11px;background:linear-gradient(90deg,#f97316,#ed561a);box-shadow:0 9px 23px #f9731633}
+.lead-box .switches{border-radius:12px;padding:5px;gap:4px}.lead-box .switches button{border-radius:9px}
+.value-strip{position:relative;z-index:2;background:white;box-shadow:0 12px 34px #0b28550b;border-bottom:1px solid #e6eef8}
+.value-inner{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:22px 0}
+.value-inner>div{display:flex;align-items:center;gap:13px;padding:0 16px;border-right:1px solid #e2eaf6}.value-inner>div:last-child{border:0}
+.value-ico{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;background:#eaf2ff;color:#1356ad;font-size:23px;border-radius:13px}
+.value-inner strong{display:block;font-size:13px}.value-inner small{display:block;color:#66809f;font-size:12px;margin-top:3px}
+.public-broadcast{background:linear-gradient(95deg,#f2f6ff,#f8fbff)!important;border-radius:12px!important;box-shadow:0 4px 14px rgba(13,45,93,.08)!important;min-height:46px!important;border-left-width:5px!important}
+.public-broadcast .bcast-row{min-height:46px!important}.bcast-content{font-size:13px!important}.bcast-tag{font-size:10px!important}
+.section{padding:70px 0}.section.soft,.integrated-panel{background:#f6f9fe}
+.section h2,.integrated-panel h2{letter-spacing:-.7px;font-size:clamp(28px,2.8vw,37px)}
+.section .sub{font-size:15px;line-height:1.7}
+.service-card,.property-card,.int-card,.query-form,.contact-card{border-radius:18px;box-shadow:0 8px 25px rgba(18,51,95,.045);border:1px solid #dfe8f6}
+.service-card{padding:25px;min-height:218px}.service-icon{font-size:31px}.service-card h3{font-size:17px}
+.service-card p{font-size:13px;line-height:1.8}
+.property-image{height:210px}.property-card:hover{box-shadow:0 18px 40px rgba(18,51,95,.16)}
+.btn{border-radius:10px}.btn.orange{background:#f97316}.btn.green{background:#0a8b54}
+.ask-assistant{background:linear-gradient(135deg,#1654ac,#12418d);box-shadow:0 12px 34px #082c7770;border:1px solid #ffffff36}
+.integrated-panel#admin{display:none!important}
+@media(max-width:1050px){.nav{gap:10px}.menu{gap:8px}.hero-grid{gap:30px}.wrap{width:min(1140px,calc(100% - 36px))}}
+@media(max-width:800px){.hero{padding:38px 0 45px}.hero h1{font-size:clamp(38px,7vw,52px)}.hero-photo{height:190px}.lead-box{padding:24px}.value-inner{grid-template-columns:1fr;gap:4px;padding:14px 0}.value-inner>div{border-right:0;border-bottom:1px solid #eef2f9;padding:9px 5px}.value-inner>div:last-child{border:0}.section{padding:48px 0}}
+@media(max-width:560px){.hero h1{font-size:40px}.hero-slogan{font-size:14px!important}.quick-find button{padding:12px 13px}.hero-photo{height:168px}.lead-box h2{font-size:23px}.wrap{width:calc(100% - 28px)}.section h2{font-size:27px}}
+.about-hero{background:linear-gradient(120deg,#0b2246,#15498e);padding:76px 0;color:white}.about-hero h1{font-size:clamp(36px,5vw,56px);line-height:1.08;margin:12px 0}.about-hero p{max-width:670px;color:#e0eaff;font-size:17px;line-height:1.8}.about-section{padding:64px 0}.about-cols{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center}.about-cols p{line-height:1.9;color:#435a75}.about-panel{background:#f5f8ff;border:1px solid #dbe5f4;border-radius:24px;padding:32px;box-shadow:0 14px 32px #092a5812}.about-panel h2{margin:0 0 18px}.about-services{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}.about-service{border:1px solid #e0e9f6;border-radius:16px;padding:22px;background:#fff}.about-service h3{margin:12px 0 6px}.about-service p{color:#58708f;font-size:13px;line-height:1.65}.about-cta{background:linear-gradient(110deg,#e96317,#fa822b);color:#fff;text-align:center;padding:45px 15px}.about-cta h2{color:#fff;margin:0 0 12px}.about-cta .btn{background:#fff;color:#bd4c10}.about-service .emoji{font-size:29px}@media(max-width:760px){.about-cols,.about-services{grid-template-columns:1fr}.about-hero{padding:48px 0}.about-section{padding:40px 0}}
+
+html{scroll-padding-top:100px}#about{scroll-margin-top:95px}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav"><a class="brand" href="#home"><span class="mark">🏠</span> Prop<span>Sathi</span></a><button class="mobile-menu" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button><nav class="menu" id="menu"><a href="#home" class="active">Home</a><a href="#properties" data-filter-link="sale">Buy</a><a href="#properties" data-filter-link="rent">Rent</a><a href="#sell">Sell</a><a href="#projects">Projects</a><a href="#loans" title="Open PropSathi EMI Calculator">Loans</a><a href="#about" title="Read About PropSathi">About</a><a href="#query" class="btn orange">Raise Query</a><button type="button" id="navCallback" class="btn outline small" aria-haspopup="dialog" aria-controls="callbackPanel">☎ Call / Callback</button><button type="button" id="navWhats" class="btn green small" aria-haspopup="dialog" aria-controls="whatsPanel">🟢 WhatsApp</button></nav></div></header><section id="publicBroadcast" class="public-broadcast" aria-label="Latest PropSathi news"><div class="bcast-row"><span class="bcast-tag" id="bcastTag">NEWS</span><div class="bcast-content"><strong id="bcastTitle">PropSathi News</strong><span id="bcastMessage" class="bcast-message">Welcome to PropSathi — your property search companion.</span></div><div class="bcast-actions"><a id="bcastAction" target="_blank" rel="noopener" hidden>Learn more →</a><button id="bcastDismiss" type="button" aria-label="Dismiss news">×</button></div></div></section>
+<main>
+<section id="home" class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">Bharose Ki Nayi Pehchaan</span><h1>Aapko Kaisi<br>Property <strong>Chahiye?</strong></h1><p class="hero-slogan">Discover homes, explore projects and connect with PropSathi — your property journey, made simpler.</p><div class="quick-find"><label for="homeSearch" class="sr-only">Search city, locality or property</label><span aria-hidden="true">⌕</span><input type="search" id="homeSearch" placeholder="City, locality, project ya BHK search karein"><button type="button" id="homeSearchBtn">Search →</button></div><div class="action-tiles"><a href="#properties" data-filter-link="sale">🏠 Buy a Home</a><a href="#properties" data-filter-link="rent">🔑 Rent a Home</a><a href="#sell">📋 Sell / Post</a></div><img class="hero-photo" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85" alt="Property agent handing over house keys" onerror="this.style.display='none'"></div><div class="lead-box"><h2>Apni Requirement Batayein</h2><p class="intro">Tell us your location and budget. We’ll help you take the next step.</p><form id="heroForm" class="lead-form"><div class="switches" data-switch-group><button type="button" class="selected" data-choice="Buy">🏠 Buy</button><button type="button" data-choice="Rent">🔑 Rent</button><button type="button" data-choice="Sell">📋 Sell</button></div><input name="intent" type="hidden" value="Buy"><div class="form-stack"><input class="field" name="name" placeholder="Aapka Naam *" required maxlength="100"><input class="field" name="phone" placeholder="Phone Number *" required inputmode="tel" pattern="[0-9+() -]{10,16}" title="Enter a valid phone number"><input class="field" name="city" placeholder="City / Location"><textarea class="field" name="details" placeholder="Apni requirement describe karein..."></textarea><button class="btn orange" type="submit">Query Submit Karein →</button></div><p class="form-status" aria-live="polite"></p></form><div class="tiny">Ya seedha call karein: <a href="tel:+918368221899">8368221899</a></div></div></div></section><section class="value-strip" aria-label="Simple property support"><div class="wrap value-inner"><div><span class="value-ico">⌕</span><span><strong>Explore Properties</strong><small>Find listings by location</small></span></div><div><span class="value-ico">✦</span><span><strong>Share Your Requirement</strong><small>Get a personalized response</small></span></div><div><span class="value-ico">☎</span><span><strong>Connect Easily</strong><small>Callback or WhatsApp</small></span></div></div></section>
+<section id="services" class="section soft"><div class="wrap"><div class="center"><span class="kicker">Services</span><h2>Hamare Services</h2><p class="sub">Aapki property journey ke liye complete solutions</p></div><div class="service-grid"><article class="service-card"><div class="service-icon">🏠</div><h3>Buy Property</h3><p>Apne budget mein best residential aur commercial properties dhoondhein.</p><a class="text-link" href="#properties" data-filter-link="sale">Properties Dekhein →</a></article><article class="service-card"><div class="service-icon">🔑</div><h3>Rent Property</h3><p>Rental properties — flat, house, PG, office — sab available.</p><a class="text-link" href="#properties" data-filter-link="rent">Rentals Dekhein →</a></article><article class="service-card"><div class="service-icon">📋</div><h3>Sell Property</h3><p>Apni property free mein list karein aur interested buyers tak pahunchein.</p><a class="text-link" href="#sell">Property List Karein →</a></article><article class="service-card"><div class="service-icon">🏗️</div><h3>Popular Projects</h3><p>Top developers ke premium projects — location aur budget ke hisaab se.</p><a class="text-link" href="#projects">Projects Dekhein →</a></article><article class="service-card"><div class="service-icon">💰</div><h3>Home Loan</h3><p>Home loan aur related credit services ke liye enquiry karein.</p><a class="text-link" href="#query">Loan Dekhein →</a></article><article class="service-card"><div class="service-icon">📞</div><h3>Raise Query</h3><p>Apni specific requirement batayein — hum personally best options dhoondhenge.</p><a class="text-link" href="#query">Query Karein →</a></article></div></div></section>
+<section id="properties" class="section"><div class="wrap"><div class="head-row"><div><span class="kicker">Featured</span><h2>Featured Properties</h2><p class="sub">Explore properties for sale and rent</p></div><div class="link-actions"><a href="#properties" data-filter-link="sale">For Sale →</a><a href="#properties" data-filter-link="rent">For Rent →</a></div></div><div class="filter-row"><button class="active" data-filter="all">All Properties</button><button data-filter="sale">For Sale</button><button data-filter="rent">For Rent</button></div><div id="propertiesGrid" class="listing-grid"></div><p class="notice">* Listings and photographs shown in this demonstration are sample content. Replace with verified live inventory before publishing.</p></div></section>
+<section id="projects" class="section soft"><div class="wrap"><div class="head-row"><div><span class="kicker">New Launches</span><h2>Popular Projects on PropSathi</h2></div><a class="text-link" href="#query">View All →</a></div><div id="projectsGrid" class="project-grid"></div><p class="center" style="margin-top:26px"><a class="btn blue" href="#query">↗ View All Projects</a></p></div></section>
+<section class="section"><div class="wrap"><div class="center"><span class="kicker">Process</span><h2>Kaise Kaam Karta Hai PropSathi?</h2><p class="sub">3 simple steps mein apni property journey shuru karein</p></div><div class="steps"><article class="step"><div class="step-number">01</div><h3>Apni Requirement Batayein</h3><p>Humein batayein aap kya dhoondh rahe hain — location, budget, property type. Form fill karein ya directly call karein.</p></article><article class="step"><div class="step-number">02</div><h3>Best Options Paayein</h3><p>Hamare experts aapko personally curated property options bhejenge jo aapki requirement se match karein.</p></article><article class="step"><div class="step-number">03</div><h3>Property Visit Karein</h3><p>Pasand aayi property visit karein, deal finalize karein. Hum poori process mein aapke saath hain.</p></article></div></div></section>
+<section id="sell" class="section sell"><div class="wrap sell-grid"><div><span class="eyebrow">100% Free Listing*</span><h2>Apni Property Free Mein List Karein</h2><p>Interested buyers aur renters tak pahunchein. Property ki details share karein aur enquiry receive karein.</p><ul class="checks"><li>Listing request free — no upfront posting fee</li><li>Buyers aur renters ki enquiries</li><li>Residential aur commercial dono list kar sakte hain</li><li>Phone aur WhatsApp par support</li></ul><button class="btn orange" onclick="openEnquiry('Sell','Post Property')">Free Mein Property Post Karein →</button></div><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000&q=85" alt="Modern residential property"></div></section>
+<section id="query" class="section soft"><div class="wrap"><div class="center"><span class="kicker">Raise Query</span><h2>Apni Property Requirement Batayein</h2><p class="sub">Hum personally aapke liye best options dhoondhenge</p></div><div class="contact-grid"><div class="contact-cards"><a class="contact-card" href="tel:+918368221899"><span style="font-size:28px">☎️</span><span><b>Call Karein</b><b style="color:#f97316">8368221899</b><small>Call for property enquiries</small></span><span style="margin-left:auto">→</span></a><a class="contact-card" href="https://wa.me/918368221899" target="_blank" rel="noopener"><span style="font-size:28px">💬</span><span><b>WhatsApp Karein</b><b style="color:#f97316">8368221899</b><small>Message us directly</small></span><span style="margin-left:auto">→</span></a><div class="contact-card"><span style="font-size:23px">🔎</span><div style="width:100%"><b>Quick Search</b><div style="display:flex;gap:7px;margin-top:9px"><input id="quickSearch" class="field" placeholder="Search properties..." style="min-width:0;padding:11px"><button class="btn blue small" onclick="searchProperties()">Search</button></div></div></div></div><form class="query-form lead-form" id="queryForm"><h3>Property Query Form</h3><p class="sub" style="margin-bottom:13px">Apni requirement submit karein</p><div class="switches" data-switch-group><button class="selected" type="button" data-choice="Buy">🏠 Buy</button><button type="button" data-choice="Sell">📋 Sell</button><button type="button" data-choice="Rent">🔑 Rent</button></div><input name="intent" type="hidden" value="Buy"><div class="form-stack"><input class="field" name="name" required placeholder="Naam *"><input class="field" name="phone" required inputmode="tel" pattern="[0-9+() -]{10,16}" title="Enter a valid phone number" placeholder="Phone *"><input class="field" name="city" placeholder="City / Location"><input class="field" name="budget" placeholder="Budget Range"><textarea class="field" name="details" placeholder="Additional requirements..."></textarea><button class="btn green" type="submit">Query Submit Karein →</button></div><p class="form-status" aria-live="polite"></p></form></div></div></section>
+<section class="section" id="faq"><div class="wrap"><div class="center"><span class="kicker">FAQ</span><h2>Aksar Pooche Jaane Wale Sawaal</h2><p class="sub">Aapke common questions ke jawab</p></div><div class="faq"><details><summary>Kya PropSathi par property listing free hai?</summary><p>Website par property listing request karna free hai. Kisi additional service ya commission ki terms ko finalise karne se pehle confirm karein.</p></details><details><summary>Kitne time mein property approve hoti hai?</summary><p>Listing review ka time documents aur information ki completeness par depend karta hai. Exact timing ki confirmation team se karein.</p></details><details><summary>Kya PropSathi verified properties dikhata hai?</summary><p>Verification status property-wise confirm karna zaroori hai. Site par sample listings ko verified mat maaniye.</p></details><details><summary>Home loan ke liye kya process hai?</summary><p>Query form mein apni details bhejein. Eligibility aur documents loan provider ki policy ke mutabiq check honge.</p></details><details><summary>Kya PropSathi commercial properties bhi handle karta hai?</summary><p>Haan, residential aur commercial properties ke liye aap query submit kar sakte hain.</p></details><details><summary>Property visit arrange karne ke liye kya karna hoga?</summary><p>Pasand ki property par Enquire Now karein ya phone/WhatsApp se sampark karein.</p></details></div></div></section>
+<section class="cta"><h2>Aaj Hi Shuru Karein</h2><p>Apna sapna poora karne mein hum aapki madad karenge. Call ya WhatsApp karein.</p><a class="btn white" href="tel:+918368221899">☎ Call: 8368221899</a> <a class="btn outline" style="background:transparent;border-color:white;color:white" href="https://wa.me/918368221899" target="_blank" rel="noopener">◉ WhatsApp Us</a></section>
+
+<section class="integrated-panel" id="loans"><div class="wrap">
+<span class="kicker">HOME LOANS</span><h2>Apna EMI Calculate Karein</h2><p class="sub">Loan estimate aapki property planning ke liye — seedha PropSathi par.</p>
+<div class="int-grid">
+<div class="int-card"><h3>Home Loan EMI Calculator</h3>
+<label class="int-field">Loan Amount (₹)<input type="number" id="intLoanAmount" min="10000" value="5000000"></label>
+<label class="int-field">Interest Rate (% yearly)<input type="number" id="intLoanRate" min="0" max="50" step="0.05" value="8.5"></label>
+<label class="int-field">Loan Tenure (years)<input type="number" id="intLoanYears" min="1" max="40" value="20"></label>
+<button class="int-btn" style="margin-top:20px;width:100%" id="intCalculate">Calculate EMI →</button></div>
+<div class="int-card"><p>Estimated Monthly EMI</p><div class="int-value" id="intEmi">—</div>
+<div class="int-stat"><span>Principal</span><strong id="intPrincipal">—</strong></div>
+<div class="int-stat"><span>Total Interest</span><strong id="intInterest">—</strong></div>
+<div class="int-stat"><span>Total Repayment</span><strong id="intTotal">—</strong></div><hr>
+<a class="btn green" id="intLoanWhatsapp" target="_blank" rel="noopener" href="https://wa.me/918368221899">Enquire on WhatsApp →</a>
+<p class="int-disclaimer">Estimates only; rates and charges vary by lender. No loan approval is implied.</p></div></div></div></section>
+<section class="about-hero" id="about"><div class="wrap"><span class="eyebrow">ABOUT PROP SATHI</span><h1>PropSathi ke Baare Mein</h1><p>Your property journey, made simpler. We help you explore homes, rental options, property listings and loan assistance with a clear, customer-focused approach.</p><a class="btn orange" href="#query">Share Your Requirement →</a></div></section>
+<section class="about-section"><div class="wrap about-cols"><div><span class="kicker">OUR MISSION</span><h2>Har Indian Ko Apna Ghar Dilana</h2><p>PropSathi is a property-assistance platform for people who want to buy, rent, list or sell residential and commercial properties. Our goal is to simplify property discovery and enquiries and help people connect with the right next steps.</p><p>Tell us your preferred location, budget and property needs. We can discuss suitable available options and help you plan the next step. Property details, ownership and legal documents should be independently verified before any commitment.</p><a class="btn orange" href="#properties">Explore Properties →</a></div><div class="about-panel"><h2>Why use PropSathi?</h2><p>✓ One place for Buy, Rent and Sell enquiries</p><p>✓ Simple requirement forms and contact options</p><p>✓ Property and project information in one place</p><p>✓ Callback and WhatsApp assistance</p><p>✓ EMI planning tool for home-loan estimates</p><p style="font-size:12px;color:#667b98;margin-top:18px">Services and listing details depend on availability and verification.</p></div></div></section>
+<section class="about-section" style="background:#f6f9ff"><div class="wrap"><div class="center"><span class="kicker">WHAT WE OFFER</span><h2>Our Services</h2><p class="sub">Property assistance at every stage of your search</p></div><div class="about-services"><article class="about-service"><div class="emoji">🏠</div><h3>Buy Property</h3><p>Explore listed properties and submit your preferred budget and location.</p></article><article class="about-service"><div class="emoji">🔑</div><h3>Rent Property</h3><p>Share your rental requirement and enquire about suitable options.</p></article><article class="about-service"><div class="emoji">🏷️</div><h3>Sell / Post Property</h3><p>Submit your property information so your listing enquiry can be reviewed.</p></article><article class="about-service"><div class="emoji">🏦</div><h3>Home Loan Assistance</h3><p>Estimate monthly EMI and enquire about next steps for a home loan.</p></article></div></div></section>
+<section class="about-cta"><h2>Apni Property Journey Shuru Karein</h2><p>Let us know how we can help you.</p><a class="btn" href="#query">Raise Your Query →</a> <a class="btn" href="https://wa.me/918368221899" target="_blank" rel="noopener">WhatsApp Us →</a></section>
+<section class="integrated-panel" id="admin" hidden aria-hidden="true"><div class="wrap">
+<span class="kicker">LOCAL ADMIN DEMO</span><h2>Enquiry Dashboard</h2>
+<div class="int-card"><p class="int-disclaimer"><strong>Demonstration only:</strong> Records shown here are stored in this browser only. This public page is not a secure CRM and cannot display enquiries submitted on other visitors' devices. Use an authenticated database before going live.</p>
+<div class="int-grid"><div class="int-card">Enquiries <strong class="int-value" id="intLeadCount" style="display:block">0</strong></div><div class="int-card">Callbacks / WhatsApp <strong class="int-value" id="intContactCount" style="display:block">0</strong></div></div>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:15px;margin:22px 0 15px;flex-wrap:wrap"><h3>Browser-local leads</h3><button id="intExport" class="int-btn">Export CSV ↓</button></div>
+<input class="field" type="search" id="intLeadSearch" placeholder="Search name, location, phone or requirement">
+<div class="int-table-wrap"><table class="int-table"><thead><tr><th>Type</th><th>Date</th><th>Name</th><th>Phone</th><th>Purpose</th><th>Details</th></tr></thead><tbody id="intLeadRows"></tbody></table></div></div></div></section>
+</main>
+<nav class="mobile-bottom-nav" aria-label="Quick navigation"><a href="#home" class="selected"><span>⌂</span>Home</a><a href="#properties" data-filter-link="sale"><span>⌕</span>Buy</a><a href="#properties" data-filter-link="rent"><span>🔑</span>Rent</a><a href="#sell"><span>＋</span>Sell</a><button type="button" id="mobileContact"><span>☎</span>Contact</button></nav>
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><div class="brand">🏠 Prop<span>Sathi</span></div><p>PropSathi aapki property ki har zaroorat ka ek hi solution hai. Buy, sell, rent ya loan — sab kuch ek hi jagah.</p><p>☎ <a style="display:inline" href="tel:+918368221899">8368221899</a><br>💬 WhatsApp: 8368221899<br>📍 India</p></div><div><h4>Quick Links</h4><a href="#home">Home</a><a href="#properties">Buy Property</a><a href="#properties">Rent Property</a><a href="#projects">Popular Projects</a><a href="#sell">Post Property</a><a href="#query">Contact Us</a></div><div><h4>Services</h4><a href="#properties">Buy Property</a><a href="#properties">Rent Property</a><a href="#sell">Sell Property</a><a href="#query">Home Loan</a><a href="#query">EMI / Loan Enquiry</a><a href="#query">Property Query</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> PropSathi. All rights reserved.</span><span>Contact: info@propsathi.com (confirm before launch)</span></div></div></footer>
+<button class="ask-assistant" id="openAssistant" type="button" aria-label="Ask PropSathi">
+  <span class="chatdot">💬</span><span>Ask PropSathi</span>
+</button>
+
+<div class="modal-panel" id="callbackPanel" role="dialog" aria-modal="true" aria-labelledby="callbackTitle">
+  <div class="popup">
+    <div class="popup-head callback">
+      <div class="hdicon">☎</div>
+      <div><h3 id="callbackTitle">Request a Callback</h3><p>Leave your details and preferred calling time</p></div>
+      <button class="popup-close" type="button" data-close-panel="callbackPanel">×</button>
+    </div>
+    <div class="popup-body">
+      <form id="callbackForm">
+        <div class="popup-grid-2">
+          <div><label class="popup-label">Your name</label><input class="popup-field" name="name" placeholder="Enter your name" required></div>
+          <div><label class="popup-label">Mobile number</label><input class="popup-field" name="phone" inputmode="tel" placeholder="10-digit mobile number" required></div>
+        </div>
+        <div style="margin-top:12px"><label class="popup-label">Callback regarding</label>
+          <select class="popup-select" name="regarding">
+            <option>Property Kharidni Hai</option>
+            <option>Property Rent Par Chahiye</option>
+            <option>Property Bechni Hai / Post</option>
+            <option>Home Loan</option>
+            <option>General Query</option>
+          </select>
+        </div>
+        <div class="popup-grid-2" style="margin-top:12px">
+          <div><label class="popup-label">Preferred day</label><select class="popup-select" name="day"><option>Today</option><option>Tomorrow</option><option>This Week</option></select></div>
+          <div><label class="popup-label">Preferred time</label><select class="popup-select" name="time"><option>As soon as possible</option><option>9 AM – 12 PM</option><option>12 PM – 3 PM</option><option>3 PM – 6 PM</option><option>6 PM – 9 PM</option></select></div>
+        </div>
+        <div style="margin-top:12px"><label class="popup-label">Location / note</label><textarea class="popup-textarea" name="note" placeholder="Location or anything we should know"></textarea></div>
+        <button class="popup-submit" type="submit">Request Callback →</button>
+        <div class="popup-note">This standalone version stores the callback request in this browser. WhatsApp notification can send the request instantly to PropSathi.</div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="modal-panel" id="whatsPanel" role="dialog" aria-modal="true" aria-labelledby="whatsTitle">
+  <div class="popup">
+    <div class="popup-head whats">
+      <div class="hdicon">🟢</div>
+      <div><h3 id="whatsTitle">WhatsApp PropSathi</h3><p>Tell us what you need before opening WhatsApp</p></div>
+      <button class="popup-close" type="button" data-close-panel="whatsPanel">×</button>
+    </div>
+    <div class="popup-body">
+      <form id="whatsForm">
+        <label class="popup-label">I want help with</label>
+        <div class="segmented" id="waIntentBtns">
+          <button type="button" class="active" data-wa-intent="Buy">🏠 Buy</button>
+          <button type="button" data-wa-intent="Rent">🔑 Rent</button>
+          <button type="button" data-wa-intent="Property Bechni Hai/Post">🏷 Property Bechni Hai/Post</button>
+          <button type="button" data-wa-intent="Loan">₹ Loan</button>
+        </div>
+        <input type="hidden" name="intent" value="Buy">
+        <div class="popup-grid-2" style="margin-top:14px">
+          <div><label class="popup-label">Your name</label><input class="popup-field" name="name" placeholder="Enter your name"></div>
+          <div><label class="popup-label">Location</label><input class="popup-field" name="location" placeholder="City / locality"></div>
+        </div>
+        <div style="margin-top:12px"><label class="popup-label">Requirement</label><textarea class="popup-textarea" name="requirement" placeholder="Example: Looking for a 2 BHK in Noida, budget around ₹60 lakh"></textarea></div>
+        <div class="preview-box">
+          <div class="cap">Message Preview</div>
+          <div id="waPreview">Hello PropSathi 👋<br><br>I would like assistance with: Buy<br><br>Please share the next steps. Thank you.</div>
+        </div>
+        <button class="popup-submit green" type="submit">Continue on WhatsApp →</button>
+        <div class="popup-note">WhatsApp will open with this message ready to send to PropSathi.</div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="modal-panel" id="assistantPanel" role="dialog" aria-modal="true" aria-labelledby="assistantTitle">
+  <div class="popup small">
+    <div class="popup-head assistant">
+      <div class="hdicon">💬</div>
+      <div><h3 id="assistantTitle">Ask PropSathi</h3><p>Quick property assistance and next-step guidance</p></div>
+      <button class="popup-close" type="button" data-close-panel="assistantPanel">×</button>
+    </div>
+    <div class="popup-body">
+      <div class="assistant-grid">
+        <button type="button" data-assist="buy">Buy / Purchase</button>
+        <button type="button" data-assist="rent">Rent / Lease</button>
+        <button type="button" data-assist="sell">Post Property</button>
+        <button type="button" data-assist="loan">Home Loan</button>
+        <button type="button" data-assist="callback">Request Callback</button>
+        <button type="button" data-assist="whatsapp">Open WhatsApp</button>
+      </div>
+      <div class="assistant-chatbox">
+        <p class="assistant-msg" id="assistantReply"><strong>PropSathi Assistant:</strong> Namaste! Main aapki property requirement samajhne mein help kar sakta hoon. Aap buy, rent, sell ya loan option चुन सकते हैं.</p>
+        <div class="assistant-input-row">
+          <input id="assistantInput" type="text" placeholder="Type your requirement here...">
+          <button class="assistant-send" id="assistantSend" type="button">Send</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="enquiryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><button class="close" id="closeModal" aria-label="Close">×</button><h2 id="modalTitle">Enquire about this property</h2><p class="sub" id="modalDesc" style="margin-bottom:17px"></p><form class="lead-form" id="modalForm"><input type="hidden" name="intent" value="Buy"><input type="hidden" name="listing" value=""><div class="form-stack"><input class="field" name="name" required placeholder="Your Name *"><input class="field" name="phone" required inputmode="tel" pattern="[0-9+() -]{10,16}" placeholder="Phone Number *"><input class="field" name="city" placeholder="City / Location"><textarea class="field" name="details" placeholder="Your requirements"></textarea><button class="btn orange" type="submit">Submit Enquiry →</button></div><p class="form-status" aria-live="polite"></p></form></div></div>
+<script>
+'use strict';
+const PHONE='918368221899';
+// Demo inventory: replace these sample records and images with verified listings before publishing.
+const properties=[
+{id:1,title:'3 BHK Luxury Apartment in Dwarka',location:'Dwarka Sector 12, New Delhi',type:'sale',price:'₹85 Lakh',rooms:'3 BHK',area:'1450 sq ft',furnish:'Semi-Furnished',tags:['Modular Kitchen','24/7 Security','Power Backup'],image:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=850&q=80'},
+{id:2,title:'2 BHK Ready to Move Flat in Noida',location:'Sector 62, Noida',type:'sale',price:'₹55 Lakh',rooms:'2 BHK',area:'1050 sq ft',furnish:'Furnished',tags:['Metro Nearby','Fully Furnished','Swimming Pool'],image:'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=850&q=80'},
+{id:3,title:'2 BHK Flat for Rent in Dwarka',location:'Dwarka Sector 6, New Delhi',type:'rent',price:'₹22,000/mo',rooms:'2 BHK',area:'950 sq ft',furnish:'Semi-Furnished',tags:['Metro Nearby','24/7 Security'],image:'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=850&q=80'},
+{id:4,title:'3 BHK Apartment for Rent in Gurgaon',location:'Golf Course Road, Gurugram',type:'rent',price:'₹45,000/mo',rooms:'3 BHK',area:'1600 sq ft',furnish:'Furnished',tags:['Parking','Power Backup'],image:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=850&q=80'}
+];
+const projects=[
+{id:11,title:'Godrej Meridian',builder:'Godrej Properties',location:'Sector 106, Gurgaon',price:'₹1.2 Cr – ₹3.5 Cr',status:'Under Construction',rooms:'2BHK, 3BHK, 4BHK',tags:['RERA Approved*','5-Star Amenities'],image:'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?w=850&q=80'},
+{id:12,title:'DLF The Crest',builder:'DLF Limited',location:'DLF Phase 5, Gurgaon',price:'₹3 Cr – ₹8 Cr',status:'Ready to Move',rooms:'3BHK, 4BHK, Penthouse',tags:['Ultra Luxury','Concierge Services'],image:'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=850&q=80'},
+{id:13,title:'Prestige City',builder:'Prestige Group',location:'Sarjapur Road, Bangalore',price:'₹65 L – ₹1.8 Cr',status:'Under Construction',rooms:'1BHK, 2BHK, 3BHK',tags:['Township Project','School & Hospital'],image:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=850&q=80'}
+];
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function card(item,project=false){let sale=item.type==='sale';return `<article class="property-card"><div class="property-image"><img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.title)}" loading="lazy"><div class="pills"><span class="pill ${project?'':sale?'for-sale':'for-rent'}">${project?escapeHTML(item.status):sale?'For Sale':'For Rent'}</span><span class="pill">${project?'Project':'Flat / Apartment'}</span></div><div class="price">${escapeHTML(item.price)}</div></div><div class="property-body"><h3>${escapeHTML(item.title)}</h3><div class="location">⌖ ${escapeHTML(item.location)}</div>${project?`<div class="location">${escapeHTML(item.builder)}</div>`:''}<div class="details"><span>▱ ${escapeHTML(item.rooms)}</span>${project?'':`<span>◈ ${escapeHTML(item.area)}</span><span>${escapeHTML(item.furnish)}</span>`}</div><div class="tags">${item.tags.map(t=>`<span>${escapeHTML(t)}</span>`).join('')}</div><div class="card-actions"><button class="btn outline" onclick="showDetails(${item.id},${project})">View Details</button><button class="btn orange" onclick="openEnquiry('${project?'Buy':sale?'Buy':'Rent'}',${JSON.stringify(item.title).replace(/"/g,'&quot;')})">Enquire Now</button><a class="wa-mini" title="WhatsApp" aria-label="WhatsApp" target="_blank" rel="noopener" href="https://wa.me/${PHONE}?text=${encodeURIComponent('Hello PropSathi, I am interested in '+item.title)}">◉</a></div></div></article>`}
+function renderProperties(filter='all',keyword=''){let matches=properties.filter(p=>(filter==='all'||p.type===filter)&&(`${p.title} ${p.location} ${p.rooms}`.toLowerCase().includes(keyword.toLowerCase())));document.getElementById('propertiesGrid').innerHTML=matches.length?matches.map(p=>card(p)).join(''):'<div class="empty">No matching sample properties. Please submit your requirement below.</div>';document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===filter));}
+function openEnquiry(intent='Buy',listing=''){document.getElementById('modalTitle').textContent=intent==='Sell'?'Post Your Property':'Property Enquiry';document.getElementById('modalDesc').textContent=listing;document.querySelector('#modalForm [name="intent"]').value=intent;document.querySelector('#modalForm [name="listing"]').value=listing;document.getElementById('enquiryModal').classList.add('show');document.body.style.overflow='hidden';}
+function showDetails(id,project=false){const item=(project?projects:properties).find(x=>x.id===id);if(item)openEnquiry(project?'Buy':item.type==='rent'?'Rent':'Buy',item.title+' • '+item.location+' • '+item.price);}
+function searchProperties(){renderProperties('all',document.getElementById('quickSearch').value.trim());document.getElementById('properties').scrollIntoView({behavior:'smooth'});}
+function showStatus(form,msg){form.querySelector('.form-status').textContent=msg;}
+document.querySelectorAll('[data-switch-group]').forEach(group=>group.addEventListener('click',event=>{const b=event.target.closest('[data-choice]');if(!b)return;group.querySelectorAll('button').forEach(x=>x.classList.toggle('selected',x===b));group.closest('form').querySelector('[name="intent"]').value=b.dataset.choice}));
+document.querySelectorAll('.lead-form').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const lead={date:new Date().toISOString(),intent:d.get('intent')||'Buy',name:String(d.get('name')||'').trim(),phone:String(d.get('phone')||'').trim(),city:String(d.get('city')||'').trim(),budget:String(d.get('budget')||'').trim(),details:String(d.get('details')||'').trim(),listing:String(d.get('listing')||'').trim()};if(!/^[+]?\d[\d ()-]{8,14}$/.test(lead.phone)){showStatus(form,'Please enter a valid phone number.');return;}try{const list=JSON.parse(localStorage.getItem('propsathi_leads')||'[]');list.push(lead);localStorage.setItem('propsathi_leads',JSON.stringify(list));}catch(e){}const msg=`Hello PropSathi,%0A${encodeURIComponent('Enquiry: '+lead.intent+'\nName: '+lead.name+'\nPhone: '+lead.phone+'\nCity: '+lead.city+'\nBudget: '+lead.budget+'\nProperty: '+lead.listing+'\nRequirement: '+lead.details)}`;showStatus(form,'Your enquiry is ready. Please send the prepared WhatsApp message to deliver it to PropSathi.');const link=document.createElement('a');link.href=`https://wa.me/${PHONE}?text=${msg}`;link.target='_blank';link.rel='noopener';link.textContent='Send Enquiry on WhatsApp →';link.className='btn green';const existing=form.querySelector('.send-wa');if(existing)existing.remove();link.classList.add('send-wa');form.querySelector('.form-status').after(link);link.click();}));
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>renderProperties(b.dataset.filter)));
+document.querySelectorAll('[data-filter-link]').forEach(a=>a.addEventListener('click',()=>renderProperties(a.dataset.filterLink)));
+document.getElementById('quickSearch').addEventListener('keydown',e=>{if(e.key==='Enter')searchProperties()});
+document.getElementById('projectsGrid').innerHTML=projects.map(p=>card(p,true)).join('');renderProperties();document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('navToggle').addEventListener('click',()=>{const m=document.getElementById('menu');m.classList.toggle('show');document.getElementById('navToggle').setAttribute('aria-expanded',m.classList.contains('show'))});document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('show')));
+document.getElementById('closeModal').addEventListener('click',()=>{document.getElementById('enquiryModal').classList.remove('show');if(!document.querySelector('.modal-panel.show'))document.body.style.overflow='';});document.getElementById('enquiryModal').addEventListener('click',e=>{if(e.target.id==='enquiryModal'){e.target.classList.remove('show');if(!document.querySelector('.modal-panel.show'))document.body.style.overflow='';}});document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('enquiryModal').classList.remove('show')});
+
+
+// Quick contact / assistant tools
+function openPanel(id){document.getElementById(id).classList.add('show');document.body.style.overflow='hidden';}
+function closePanel(id){document.getElementById(id).classList.remove('show');if(!document.querySelector('.modal-panel.show, .modal.show'))document.body.style.overflow='';}
+const callbackBtn=document.getElementById('navCallback'); if(callbackBtn) callbackBtn.addEventListener('click',()=>openPanel('callbackPanel'));
+const navWhatsBtn=document.getElementById('navWhats'); if(navWhatsBtn) navWhatsBtn.addEventListener('click',()=>openPanel('whatsPanel'));
+const assistBtn=document.getElementById('openAssistant'); if(assistBtn) assistBtn.addEventListener('click',()=>openPanel('assistantPanel'));
+document.querySelectorAll('[data-close-panel]').forEach(btn=>btn.addEventListener('click',()=>closePanel(btn.dataset.closePanel)));
+document.querySelectorAll('.modal-panel').forEach(panel=>panel.addEventListener('click',e=>{if(e.target===panel)closePanel(panel.id)}));
+
+const waForm=document.getElementById('whatsForm');
+const waPreview=document.getElementById('waPreview');
+function refreshWaPreview(){
+  if(!waForm||!waPreview) return;
+  const d=new FormData(waForm);
+  const intent=d.get('intent')||'Buy';
+  const name=(d.get('name')||'').toString().trim();
+  const location=(d.get('location')||'').toString().trim();
+  const requirement=(d.get('requirement')||'').toString().trim();
+  let html=`Hello PropSathi 👋<br><br>`;
+  if(name) html+=`My name is ${escapeHTML(name)}.<br>`;
+  html+=`I would like assistance with: ${escapeHTML(intent)}<br>`;
+  if(location) html+=`Preferred location: ${escapeHTML(location)}<br>`;
+  if(requirement) html+=`Requirement: ${escapeHTML(requirement)}<br>`;
+  html+='<br>Please share the next steps. Thank you.';
+  waPreview.innerHTML=html;
+}
+if(waForm){
+  document.querySelectorAll('#waIntentBtns [data-wa-intent]').forEach(btn=>btn.addEventListener('click',()=>{
+    document.querySelectorAll('#waIntentBtns [data-wa-intent]').forEach(x=>x.classList.toggle('active',x===btn));
+    waForm.querySelector('[name="intent"]').value=btn.dataset.waIntent;
+    refreshWaPreview();
+  }));
+  waForm.addEventListener('input',refreshWaPreview);
+  refreshWaPreview();
+  waForm.addEventListener('submit',e=>{
+    e.preventDefault();
+    const d=new FormData(waForm);
+    const lead={date:new Date().toISOString(),source:'whatsapp_popup',intent:d.get('intent'),name:d.get('name'),location:d.get('location'),requirement:d.get('requirement')};
+    try{const list=JSON.parse(localStorage.getItem('propsathi_whatsapp_requests')||'[]');list.push(lead);localStorage.setItem('propsathi_whatsapp_requests',JSON.stringify(list));}catch(err){}
+    const lines=[
+      'Hello PropSathi 👋',
+      d.get('name')?`Name: ${d.get('name')}`:'',
+      `Help Needed: ${d.get('intent')||'Buy'}`,
+      d.get('location')?`Location: ${d.get('location')}`:'',
+      d.get('requirement')?`Requirement: ${d.get('requirement')}`:'',
+      'Please share the next steps. Thank you.'
+    ].filter(Boolean).join('\n');
+    window.open(`https://wa.me/${PHONE}?text=${encodeURIComponent(lines)}`,'_blank','noopener');
+  });
+}
+
+const callbackForm=document.getElementById('callbackForm');
+if(callbackForm){
+  callbackForm.addEventListener('submit',e=>{
+    e.preventDefault();
+    const d=new FormData(callbackForm);
+    const phone=(d.get('phone')||'').toString().trim();
+    if(!/^[+]?[0-9][0-9 ()-]{8,14}$/.test(phone)){alert('Please enter a valid phone number.');return;}
+    const req={date:new Date().toISOString(),name:d.get('name'),phone,regarding:d.get('regarding'),day:d.get('day'),time:d.get('time'),note:d.get('note')};
+    try{const list=JSON.parse(localStorage.getItem('propsathi_callback_requests')||'[]');list.push(req);localStorage.setItem('propsathi_callback_requests',JSON.stringify(list));}catch(err){}
+    const message=[
+      'Hello PropSathi, callback request details:',
+      `Name: ${req.name}`,
+      `Phone: ${req.phone}`,
+      `Regarding: ${req.regarding}`,
+      `Preferred Day: ${req.day}`,
+      `Preferred Time: ${req.time}`,
+      req.note?`Location/Note: ${req.note}`:''
+    ].filter(Boolean).join('\n');
+    if(confirm('Callback request saved. Click OK to also send it on WhatsApp now.')){
+      window.open(`https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`,'_blank','noopener');
+    }
+    callbackForm.reset();
+    closePanel('callbackPanel');
+  });
+}
+
+const assistantReply=document.getElementById('assistantReply');
+const assistantInput=document.getElementById('assistantInput');
+function setAssistantReply(text){if(assistantReply)assistantReply.innerHTML='<strong>PropSathi Assistant:</strong> '+text;}
+document.querySelectorAll('[data-assist]').forEach(btn=>btn.addEventListener('click',()=>{
+  const kind=btn.dataset.assist;
+  if(kind==='buy'){setAssistantReply('Aap buy / purchase ke liye enquiry fill kar sakte hain. Main aapko featured properties aur requirement form tak le ja raha hoon.');closePanel('assistantPanel');document.getElementById('properties').scrollIntoView({behavior:'smooth'});renderProperties('sale');}
+  if(kind==='rent'){setAssistantReply('Rent / lease ke liye aap properties section mein available rental options dekh sakte hain.');closePanel('assistantPanel');document.getElementById('properties').scrollIntoView({behavior:'smooth'});renderProperties('rent');}
+  if(kind==='sell'){setAssistantReply('Agar aap property post karna chahte hain, main aapko free listing section tak le ja raha hoon.');closePanel('assistantPanel');document.getElementById('sell').scrollIntoView({behavior:'smooth'});}
+  if(kind==='loan'){setAssistantReply('Home loan assistance ke liye aap query form ya WhatsApp option use kar sakte hain.');closePanel('assistantPanel');document.getElementById('query').scrollIntoView({behavior:'smooth'});}
+  if(kind==='callback'){closePanel('assistantPanel');openPanel('callbackPanel');}
+  if(kind==='whatsapp'){closePanel('assistantPanel');openPanel('whatsPanel');}
+}));
+if(document.getElementById('assistantSend')) document.getElementById('assistantSend').addEventListener('click',()=>{
+  const txt=(assistantInput.value||'').trim().toLowerCase();
+  if(!txt){setAssistantReply('Kripya apni requirement type karein — jaise 2 BHK Noida, rent in Dwarka, ya home loan assistance.');return;}
+  if(txt.includes('rent')){setAssistantReply('Aap rental property dhoondh rahe hain. Main rent options khol sakta hoon ya WhatsApp enquiry bhej sakta hoon.');renderProperties('rent');}
+  else if(txt.includes('buy')||txt.includes('kharid')){setAssistantReply('Aap buy property mein interested hain. Main aapko sale listings aur enquiry options dikha sakta hoon.');renderProperties('sale');}
+  else if(txt.includes('sell')||txt.includes('post')){setAssistantReply('Aap property post / sell karna chahte hain. Free listing section use kijiye, ya callback request daal dijiye.');}
+  else if(txt.includes('loan')){setAssistantReply('Home loan ke liye hum aapko suitable assistance ke options de sakte hain. Query form ya WhatsApp best rahega.');}
+  else{setAssistantReply('Dhanyavaad. Hum aapki requirement note kar rahe hain. Aap Callback ya WhatsApp options use karke instantly connect bhi kar sakte hain.');}
+});
+
+// Also wire existing small buttons where useful
+
+// prevent body freeze issue when closing original enquiry modal
+const originalCloseModal = document.getElementById('closeModal');
+if(originalCloseModal){originalCloseModal.addEventListener('click',()=>{if(!document.querySelector('.modal-panel.show'))document.body.style.overflow='';});}
+document.getElementById('enquiryModal').addEventListener('click',e=>{if(e.target.id==='enquiryModal' && !document.querySelector('.modal-panel.show'))document.body.style.overflow='';});
+
+
+// App-style quick navigation and home search
+const homeSearch=document.getElementById('homeSearch');
+function doHomeSearch(){if(!homeSearch)return;const q=homeSearch.value.trim();renderProperties('all',q);document.getElementById('properties').scrollIntoView({behavior:'smooth',block:'start'});}
+document.getElementById('homeSearchBtn')?.addEventListener('click',doHomeSearch);
+homeSearch?.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();doHomeSearch();}});
+document.getElementById('mobileContact')?.addEventListener('click',()=>openPanel('callbackPanel'));
+document.querySelectorAll('.mobile-bottom-nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.mobile-bottom-nav a').forEach(item=>item.classList.toggle('selected',item===a));}));
+
+</script>
+
+<script>
+(function(){
+"use strict";
+const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(n);
+function calc(){
+let p=Number(document.getElementById('intLoanAmount').value),r=Number(document.getElementById('intLoanRate').value)/1200,n=Math.round(Number(document.getElementById('intLoanYears').value)*12);
+if(!Number.isFinite(p)||p<=0||!Number.isFinite(r)||r<0||r>0.05||!Number.isFinite(n)||n<=0){alert('Enter valid loan amount, interest rate and years.');return;}
+const emi=r===0?p/n:p*r/(1-Math.pow(1+r,-n)),total=emi*n,interest=Math.max(0,total-p);
+for(let [id,v] of [['intEmi',emi],['intPrincipal',p],['intInterest',interest],['intTotal',total]])document.getElementById(id).textContent=money(v);
+document.getElementById('intLoanWhatsapp').href='https://wa.me/918368221899?text='+encodeURIComponent('Hello PropSathi, I need home loan assistance for '+money(p)+'. Estimated EMI: '+money(emi)+'.');
+}
+document.getElementById('intCalculate').addEventListener('click',calc);calc();
+const keys=[['propsathi_leads','Enquiry'],['propsathi_callback_requests','Callback'],['propsathi_whatsapp_requests','WhatsApp']];
+const rows=[];
+for(const [key,type] of keys){try{const list=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(list))continue;for(const x of list)rows.push({type,date:x.date||'',name:x.name||'',phone:x.phone||'',purpose:x.intent||x.regarding||'',details:[x.city||x.location||'',x.budget||'',x.details||x.requirement||x.note||'',x.listing||''].filter(Boolean).join(' • ')})}catch(e){}}
+rows.sort((a,b)=>b.date.localeCompare(a.date));
+document.getElementById('intLeadCount').textContent=rows.filter(x=>x.type==='Enquiry').length;
+document.getElementById('intContactCount').textContent=rows.filter(x=>x.type!=='Enquiry').length;
+const columns=['type','date','name','phone','purpose','details'];
+function render(){const term=document.getElementById('intLeadSearch').value.toLowerCase(),body=document.getElementById('intLeadRows');body.replaceChildren();for(const r of rows.filter(x=>columns.some(k=>String(x[k]).toLowerCase().includes(term)))){const tr=document.createElement('tr');for(const k of columns){const td=document.createElement('td');td.textContent=r[k];tr.append(td)}body.append(tr)}}
+document.getElementById('intLeadSearch').addEventListener('input',render);render();
+document.getElementById('intExport').addEventListener('click',()=>{const csv=[columns,...rows.map(r=>columns.map(k=>String(r[k]||'')))].map(row=>row.map(x=>'"'+x.replace(/"/g,'""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='propsathi-browser-leads.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
+})();
+</script>
+<script>(function(){'use strict';
+const key='propsathi_demo_landing_broadcast_v1',section=document.getElementById('publicBroadcast');
+if(!section)return;
+const $=id=>document.getElementById(id);
+let dismissed='';
+function draw(){
+ let b=null;try{b=JSON.parse(localStorage.getItem(key)||'null')}catch(e){}
+ const valid=b&&b.published&&(!b.expires||new Date(b.expires+'T23:59:59').getTime()>=Date.now());
+ if(b&&!valid){section.hidden=true;return}
+ if(valid&&dismissed===b.updated){section.hidden=true;return}
+ section.hidden=false;section.className='public-broadcast'+(valid?' '+(b.kind||'info'):'');
+ $('bcastTag').textContent=valid&&b.kind==='offer'?'OFFER':valid&&b.kind==='alert'?'ALERT':'NEWS';
+ $('bcastTitle').textContent=valid?(b.title||'PropSathi News'):'PropSathi News';
+ $('bcastMessage').textContent=valid?(b.message||''):'Welcome to PropSathi — your property search companion.';
+ const a=$('bcastAction');a.hidden=true;a.removeAttribute('href');
+ if(valid&&b.url){try{const u=new URL(b.url,location.href);if(u.protocol==='https:'||u.protocol==='http:'&&u.origin===location.origin){a.href=u.href;a.textContent=b.cta||'View details →';a.hidden=false}}catch(e){}}
+}
+$('bcastDismiss').addEventListener('click',()=>{let b=null;try{b=JSON.parse(localStorage.getItem(key)||'null')}catch(e){} dismissed=b?.updated||'default'; section.hidden=true;});
+window.addEventListener('storage',draw);draw();
+})();</script><section id="psCloudListings" style="max-width:1180px;margin:48px auto;padding:20px"><h2 style="font-size:30px;color:#143761">Published Properties</h2><p>Explore available Buy, Rent and Sell listings from PropSathi.</p><select id="psPurpose" style="max-width:220px;padding:12px;border:1px solid #cbd8e8;border-radius:9px"><option value="">All properties</option><option>Buy</option><option>Rent</option><option>Sell</option></select><div id="psGrid" class="ps-grid" aria-live="polite"></div></section>
+<style>.ps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:22px}.ps-card{overflow:hidden;border:1px solid #e0e8f3;border-radius:18px;background:#fff;box-shadow:0 12px 28px #10284918}.ps-card img,.ps-img{height:180px;width:100%;object-fit:cover;background:linear-gradient(125deg,#183861,#628de0)}.ps-img{display:grid;place-items:center;color:#fff;font-size:55px}.ps-content{padding:17px}.ps-content h3{margin:0 0 6px}.ps-content p{margin:6px 0;color:#566780}.ps-content strong{color:#ec6823}.ps-content button{background:#153d71;color:white;border:0;border-radius:9px;padding:11px 16px;margin-top:12px;cursor:pointer}.ps-notice{grid-column:1/-1;background:#f1f6fc;border-radius:14px;padding:22px;color:#49627a}#psDialog{max-width:450px;width:95%;border:0;border-radius:18px;padding:25px;box-shadow:0 20px 80px #0004}#psDialog::backdrop{background:#091d3c99}#psDialog input,#psDialog textarea{width:100%;padding:12px;border:1px solid #d6e1ed;border-radius:9px;margin:6px 0}#psDialog button{padding:11px 14px;border:0;border-radius:9px;cursor:pointer}#psDialog button[type=submit]{background:#153d71;color:white}</style><dialog id="psDialog"><form id="psEnquiry"><h2>Property Enquiry</h2><p id="psEnquiryTitle"></p><input name="name" placeholder="Customer name" minlength="2" maxlength="150" required><input name="phone" placeholder="Mobile number" minlength="8" maxlength="20" required><input name="email" type="email" placeholder="Email (optional)"><textarea name="message" maxlength="2000" placeholder="Your requirement"></textarea><div style="display:flex;gap:10px"><button type="submit">Submit Enquiry</button><button type="button" id="psCancel">Cancel</button></div></form></dialog><script src="./config.js"></script><script type="module" src="./website-cloud.js"></script></body></html>
